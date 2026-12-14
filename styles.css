@@ -59,3 +59,14 @@
 .contact-section .affiliation{margin-top:0;background:#fff;border:1px solid #e0e8ec;max-width:520px}
 .affiliation a{font-size:13px;font-weight:600;color:#3e829f}
 .affiliation a:hover{text-decoration:underline}
+.origin-section{background:#14263a;color:#b9c9d6}
+.origin-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}
+.origin-section .section-kicker{color:#7eb6cb}
+.origin-section h2{color:#fff}.origin-section h2 em{color:#89bfd0}
+.origin-logo{display:inline-block;margin:30px 0 26px;padding:14px 22px;background:#fff;border-radius:4px}
+.origin-logo img{display:block;width:230px;max-width:100%;height:auto}
+.origin-section p{max-width:480px}.origin-section .large-copy{color:#e9f1f5}
+.origin-photo{margin:0}
+.origin-photo img{display:block;width:100%;max-width:440px;margin-left:auto;border:1px solid #2c4258;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.origin-photo figcaption{max-width:440px;margin:12px 0 0 auto;font-size:11px;color:#8fa6b6}
+@media(max-width:680px){.origin-grid{grid-template-columns:1fr;gap:36px}.origin-photo img,.origin-photo figcaption{margin-left:0}}
